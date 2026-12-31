@@ -10,6 +10,25 @@ I started this project with the **OpenAI API**. Because OpenAI is paid, I switch
 🔗 **Website:** https://sigmagpt-app.vercel.app
 
 ---
+## 📸 Screenshots
+
+### Login Page
+
+![SigmaGPT login page](screenshots/login.png)
+
+### New Chat
+
+![SigmaGPT new chat screen](screenshots/new-chat.png)
+
+### Chat Reply and Settings
+
+![SigmaGPT chat reply with settings menu](screenshots/chat-settings.png)
+
+### Account Info
+
+![SigmaGPT account info panel](screenshots/account-info.png)
+
+---
 ## ✨ Features
 
 - 🔐 User Authentication (Sign Up / Login / Logout)
@@ -77,5 +96,10 @@ SigmaGPT/
 │   ├── package.json
 │   └── vercel.json
 │
+├── screenshots/
+│   ├── login.png
+│   ├── new-chat.png
+│   ├── chat-settings.png
+│   └── account-info.png
 ├── .gitignore
 └── README.md
