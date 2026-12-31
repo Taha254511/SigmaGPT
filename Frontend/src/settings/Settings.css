@@ -1,0 +1,161 @@
+.settingsOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+}
+
+.settingsCard {
+    width: min(420px, calc(100% - 2rem));
+    background: #171717;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 1.1rem 1.2rem 1.3rem;
+    text-align: left;
+}
+
+.settingsHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.settingsHeader h2 {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.settingsBack,
+.settingsClose {
+    border: none;
+    background: transparent;
+    color: #ececec;
+    cursor: pointer;
+    font-size: 1.1rem;
+    width: 28px;
+}
+
+.settingsCard button,
+.confirmCard button {
+    margin: 0;
+    border: none;
+}
+
+.settingsOption {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0.7rem;
+    border: none;
+    background: #323232;
+    color: #ececec;
+    padding: 0.85rem 0.9rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.95rem;
+}
+
+.settingsOption:hover {
+    background: #3a3a3a;
+}
+
+.accountInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    min-height: 220px;
+}
+
+.accountRow {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    background: #212121;
+    border-radius: 10px;
+    padding: 0.75rem 0.85rem;
+}
+
+.accountRow span {
+    color: #b4b4b4;
+    font-size: 0.75rem;
+}
+
+.accountRow strong {
+    font-weight: 500;
+    word-break: break-word;
+}
+
+.deleteAccountBtn {
+    margin-top: auto;
+    width: fit-content;
+    justify-content: flex-start;
+    border: none;
+    background: transparent;
+    color: #ff4d4d;
+    cursor: pointer;
+    font-size: 0.95rem;
+    padding: 0.7rem 0;
+    text-align: left;
+}
+
+.deleteAccountBtn:hover {
+    color: #ff7070;
+}
+
+.settingsError {
+    color: #ff4d4d;
+    margin: 0;
+    font-size: 0.85rem;
+}
+
+.confirmOverlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.confirmCard {
+    width: min(360px, calc(100% - 2rem));
+    background: #212121;
+    border-radius: 14px;
+    padding: 1.2rem;
+    text-align: left;
+}
+
+.confirmCard h3,
+.confirmCard p {
+    margin: 0 0 0.6rem;
+}
+
+.confirmCard p {
+    color: #b4b4b4;
+    font-size: 0.85rem;
+}
+
+.confirmActions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.6rem;
+    margin-top: 1rem;
+}
+
+.confirmActions button {
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 0.9rem;
+    cursor: pointer;
+    background: #323232;
+    color: #ececec;
+}
+
+.confirmDeleteBtn {
+    background: #c62828 !important;
+}

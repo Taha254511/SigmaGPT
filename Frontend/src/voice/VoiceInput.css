@@ -1,0 +1,24 @@
+.voiceBtn {
+    position: absolute;
+    right: 52px;
+    height: 35px;
+    width: 35px;
+    border: none;
+    background: transparent;
+    color: #b4b4b4;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.voiceBtn:hover {
+    color: #fff;
+}
+
+.voiceBtn.listening {
+    color: #ff5a5a;
+}
+
+.voiceBtn:disabled {
+    cursor: default;
+    opacity: 0.5;
+}

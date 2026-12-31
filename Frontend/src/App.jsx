@@ -4,8 +4,10 @@ import ChatWindow from "./ChatWindow.jsx";
 import {MyContext} from "./MyContext.jsx";
 import { useState } from 'react';
 import {v1 as uuidv1} from "uuid";
+import { AuthProvider, useAuth } from "./auth/AuthContext.jsx";
+import AuthPage from "./auth/AuthPage.jsx";
 
-function App() {
+function ChatApp() {
   const [prompt, setPrompt] = useState("");
   const [reply, setReply] = useState(null);
   const [currThreadId, setCurrThreadId] = useState(uuidv1());
@@ -32,4 +34,26 @@ function App() {
   )
 }
 
-export default App
+function App() {
+  const { user, loading } = useAuth();
+
+  if(loading) {
+    return <div className="app"></div>;
+  }
+
+  if(!user) {
+    return <AuthPage />;
+  }
+
+  return <ChatApp />;
+}
+
+function AppWithAuth() {
+  return (
+    <AuthProvider>
+      <App />
+    </AuthProvider>
+  );
+}
+
+export default AppWithAuth;

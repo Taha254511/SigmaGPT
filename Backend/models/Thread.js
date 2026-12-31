@@ -10,6 +10,14 @@ const MessageSchema = new mongoose.Schema({
         type: String,
         required: true
     },
+    attachments: [{
+        fileId: String,
+        originalName: String,
+        mimeType: String,
+        kind: String,
+        storedName: String,
+        extractedText: String
+    }],
     timestamp: {
         type: Date,
         default: Date.now
@@ -17,6 +25,11 @@ const MessageSchema = new mongoose.Schema({
 });
 
 const ThreadSchema = new mongoose.Schema({
+    userId: {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: "User",
+        required: true
+    },
     threadId: {
         type: String,
         required: true,

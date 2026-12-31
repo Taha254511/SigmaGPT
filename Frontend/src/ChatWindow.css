@@ -7,6 +7,7 @@
     justify-content: space-between;
     align-items: center;
     text-align: center;
+    overflow: hidden;
 }
 
 /* navbar */
@@ -59,7 +60,7 @@ input {
     width: 100%;
     border: none;
     background-color: rgba(255, 255, 255, 0.05);
-    padding: 20px;
+    padding: 20px 92px 20px 60px;
     font-size: 0.8rem;
     border-radius: 14px;
     box-shadow: rgba(0, 0, 0, 0.05) 0 54px 55px,

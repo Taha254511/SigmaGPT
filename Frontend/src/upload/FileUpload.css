@@ -1,0 +1,63 @@
+.fileUpload {
+    width: 100%;
+    max-width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.attachBtn {
+    position: absolute;
+    left: 12px;
+    height: 35px;
+    width: 35px;
+    border: none;
+    background: transparent;
+    color: #b4b4b4;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.attachBtn:hover {
+    color: #fff;
+}
+
+.fileChips,
+.attachmentPreview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.fileChip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background-color: #323232;
+    color: #ececec;
+    border-radius: 999px;
+    padding: 0.25rem 0.6rem;
+    font-size: 0.75rem;
+}
+
+.fileChip button {
+    border: none;
+    background: transparent;
+    color: #b4b4b4;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.attachmentPreview {
+    justify-content: flex-end;
+    margin: 0.4rem 0 0.6rem 2rem;
+}
+
+.attachmentPreview img {
+    max-width: 220px;
+    max-height: 160px;
+    border-radius: 12px;
+    object-fit: cover;
+}

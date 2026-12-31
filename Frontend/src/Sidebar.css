@@ -41,6 +41,22 @@ button:hover {
     margin: 10px;
     padding: 10px;
     height: 100%;
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #000 #171717;
+}
+
+.history::-webkit-scrollbar {
+    width: 8px;
+}
+
+.history::-webkit-scrollbar-track {
+    background: #171717;
+}
+
+.history::-webkit-scrollbar-thumb {
+    background: #000;
+    border-radius: 8px;
 }
 
 .history li {

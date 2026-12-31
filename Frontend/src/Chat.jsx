@@ -4,10 +4,15 @@ import { MyContext } from "./MyContext";
 import ReactMarkdown from "react-markdown";
 import rehypeHighlight from "rehype-highlight";
 import "highlight.js/styles/github-dark.css";
+import AttachmentPreview from "./upload/AttachmentPreview.jsx";
 
-function Chat() {
+function Chat({ loading }) {
     const {newChat, prevChats, reply} = useContext(MyContext);
     const [latestReply, setLatestReply] = useState(null);
+    const lastMessage = prevChats?.[prevChats.length - 1];
+    const replyComplete = !loading
+        && lastMessage?.role === "assistant"
+        && (reply === null || latestReply === reply);
 
     useEffect(() => {
         if(reply === null) {
@@ -16,6 +21,8 @@ function Chat() {
         }
 
         if(!prevChats?.length) return;
+
+        if(typeof reply !== "string") return;
 
         const content = reply.split(" "); //individual words
 
@@ -32,7 +39,7 @@ function Chat() {
     }, [prevChats, reply])
 
     return (
-        <>
+        <div className="chatArea">
             {newChat && <h1>Start a New Chat!</h1>}
             <div className="chats">
                 {
@@ -40,7 +47,10 @@ function Chat() {
                         <div className={chat.role === "user"? "userDiv" : "gptDiv"} key={idx}>
                             {
                                 chat.role === "user"? 
-                                <p className="userMessage">{chat.content}</p> : 
+                                <div>
+                                    <AttachmentPreview attachments={chat.attachments} />
+                                    <p className="userMessage">{chat.content}</p>
+                                </div> : 
                                 <ReactMarkdown rehypePlugins={[rehypeHighlight]}>{chat.content}</ReactMarkdown>
                             }
                         </div>
@@ -52,9 +62,18 @@ function Chat() {
                         <>
                             {
                                 latestReply === null ? (
-                                    <div className="gptDiv" key={"non-typing"} >
-                                    <ReactMarkdown rehypePlugins={[rehypeHighlight]}>{prevChats[prevChats.length-1].content}</ReactMarkdown>
-                                </div>
+                                    prevChats[prevChats.length-1].role === "user" ? (
+                                        <div className="userDiv" key={"latest-user"}>
+                                            <div>
+                                                <AttachmentPreview attachments={prevChats[prevChats.length-1].attachments} />
+                                                <p className="userMessage">{prevChats[prevChats.length-1].content}</p>
+                                            </div>
+                                        </div>
+                                    ) : (
+                                        <div className="gptDiv" key={"non-typing"} >
+                                        <ReactMarkdown rehypePlugins={[rehypeHighlight]}>{prevChats[prevChats.length-1].content}</ReactMarkdown>
+                                    </div>
+                                    )
                                 ) : (
                                     <div className="gptDiv" key={"typing"} >
                                      <ReactMarkdown rehypePlugins={[rehypeHighlight]}>{latestReply}</ReactMarkdown>
@@ -66,8 +85,10 @@ function Chat() {
                     )
                 }
 
+                {replyComplete && <hr className="replyEndLine" />}
+
             </div>
-        </>
+        </div>
     )
 }
 
