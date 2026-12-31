@@ -9,8 +9,6 @@ I started this project with the **OpenAI API**. Because OpenAI is paid, I switch
 
 🔗 **Website:** https://sigmagpt-app.vercel.app
 
-🔗 **API:** https://sigmagpt-api.vercel.app
-
 ---
 ## ✨ Features
 
