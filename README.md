@@ -14,19 +14,20 @@ I started this project with the **OpenAI API**. Because OpenAI is paid, I switch
 
 ### Login Page
 
-![SigmaGPT login page](screenshots/login.png)
+<img width="1916" height="1005" alt="Screenshot 2026-12-31 161533" src="https://github.com/user-attachments/assets/47946a09-fcdb-441a-b8fa-3d41bed0632b" />
+
 
 ### New Chat
 
-![SigmaGPT new chat screen](screenshots/new-chat.png)
+<img width="1917" height="1027" alt="Screenshot 2026-12-31 161637" src="https://github.com/user-attachments/assets/bdd90790-3150-4142-a14f-810fb2716b9a" />
 
 ### Chat Reply and Settings
 
-![SigmaGPT chat reply with settings menu](screenshots/chat-settings.png)
+<img width="1907" height="1017" alt="Screenshot 2026-12-31 161803" src="https://github.com/user-attachments/assets/4d1dd92b-f108-4aa2-9c1d-1c1ccd5f6567" />
 
 ### Account Info
 
-![SigmaGPT account info panel](screenshots/account-info.png)
+<img width="1917" height="1010" alt="Screenshot 2026-12-31 161815" src="https://github.com/user-attachments/assets/5ec05dd9-e991-433a-992c-6dfed19569cd" />
 
 ---
 ## ✨ Features
